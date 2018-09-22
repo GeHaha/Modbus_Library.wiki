@@ -11,6 +11,6 @@ Server：IT用语；响应请求；
 Client：IT用语；发送请求；
 在Modbus中，Slave和Server意思相同，Master和Client意思相同。
 
-
+![结构示意图](https://github.com/GeHaha/Modbus_Library/blob/master/picture/modbus%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE.png)
 
 
